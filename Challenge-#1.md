@@ -17,3 +17,7 @@ Los incendios forestales son un factor altamente riesgoso en Chía, Cundinamarca
 5. [Referencias](#referencias)  
 6. [Anexos](#anexos)  
 7. [Video](#video)  
+
+# Referencias 
+
+[1] Secretaría de Planeación, "ERB Incendios Forestales," Alcaldía de Chía, Cundinamarca, Colombia, 2022. [Online]. Available: https://pot.chia-cundinamarca.gov.co/documentos2022/ERB%20Incendios%20forestales_PUB.pdf. [Accessed: 15-Feb-2025].
