@@ -37,7 +37,7 @@ El sistema IoT consta de los siguientes módulos principales:
 
 * Módulo de Alerta: Incluye un buzzer, un módulo LED RGB y una pantalla LED para alertar en caso de presencia de un incendio.
 
-![Diagrama de arquitectura del sistema IoT]()
+![Diagrama de arquitectura del sistema IoT](https://github.com/Joel-109/Internet_de_las_Cosas/blob/main/Diagrama%20aarquitectura.jpg)
 
 ### Desarrollo Teórico Modular
 
