@@ -54,6 +54,22 @@ Cada módulo del sistema está diseñado para garantizar la detección y notific
 
 ### Configuración Experimental
 
+En lo que concierne a la configuración Experimental, se llevó a cabo una simulación en el software WokWi, que permitió observar el comportamiento de los distintos elementos a usar, verificando que las conexiones y el programa creado, funcionarán en el entorno real. De este modo, se presentan los materiales usados en el desafío:
+
+| Número     | Material | Propósito |
+|------------|-----------|---------------|
+| 1 | Arduino UNO   | Hardware utilizado para la recepción de datos de sensores, procesamiento y envío de información o señales a actuadores. |
+| 2 | DS18B20 | Capturar la temperatura del ambiente. |
+| 3 | MQ-2  | Detectar gases en el entorno.|
+| 4 | Sensor de Flama    | Percibir algún índice de fuego, identificando alguna llama.|
+| 5 | Led-RGB   | Indicar distintos estados de alerta, dependiendo de los fenómenos. |
+| 6 | Piezo Buzzer   | Generar un sonido llamativo, para informar la aparición de un incendio forestal. |
+| 7 | Display LCD 16x2 I2C | Informar datos relacionados a la temperatura ambiente y gases.|
+| 8 | Diodos Led (Verde y Azul) | Exponer la aparición de un aumento fuera de los límites de temperatura o gas. |
+| 9 | Resistencias | Reducir la corriente que pasa a tráves de los cables |
+| 10 | Jumpers y Cables | Conectar los distintos componentes entre sí |
+
+
 Para validar el correcto funcionamiento del sistema, se realizarán pruebas en un ambiente controlado que simule condiciones de incendio. Se grabará un video de los ensayos para documentar la eficacia del prototipo y su capacidad de detección y alerta. EN DESARROLLO...
 
 # Referencias 
