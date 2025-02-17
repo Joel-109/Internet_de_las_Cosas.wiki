@@ -33,12 +33,12 @@ El sistema está basado en el microcontrolador Arduino Uno R3 y emplea sensores 
 
 El sistema IoT consta de los siguientes módulos principales:
 
-* Módulo de Sensores: Compuesto por sensores de temperatura (DS180b120), gas(MQ-2) y llama, encargados de monitorear las condiciones ambientales, donde los sensores de temperatura y gas captaran 
+* Módulo de Sensores: Compuesto por sensores de temperatura (DS180b120), gas(MQ-2) y llama, encargados de monitorear las condiciones ambientales, donde el sensor de flama transimitrá información en forma de señal digital, el sensor de gas señales análogas y el sensor de temperatura transmitirá datos usando el protocolo OneWire.
 
-* Módulo de Procesamiento
- Arduino Uno R3, que recibe los datos de los sensores y evalúa si se cumplen las condiciones para activar una alerta.
+- **Módulo de Procesamiento:**
+Consiste en la etapa de recepción, procesamiento y toma de desiciones a partir de los datos adquiridos. En este sentido, el Hardware del modulo corresponderá a un Arduino UNO, que recibirá señales tanto digitales como análogas en sus distintos puertos. Por otra parte, el software que correrá dentro del Arduino UNO será un programa que, a partir de los datos brindados por los sensores, actuará enviando información al display LCD por I2C o enviando señales digitales para activar los actuadores.
 
-* Módulo de Alerta: Incluye un buzzer, un módulo LED RGB y una pantalla LED para alertar en caso de presencia de un incendio.
+* Módulo de Actuadores: Incluye un buzzer, un módulo LED RGB y una pantalla LED para alertar en caso de presencia de un incendio. De esta forma, el display LCD 16x2 IC2 recibirá los datos de temperatura y gas, imprimiendolos en pantalla; el LED RGB obtendrá distintos valores que dependen de las señales de alerta, cambiando de color; y el buzzer comenzará a sonar cuando en definitiva se active la señal de alerta de incendio forestal.
 
 ![Diagrama de arquitectura del sistema IoT](https://github.com/Joel-109/Internet_de_las_Cosas/blob/main/Diagrama%20aarquitectura.jpg)
 
