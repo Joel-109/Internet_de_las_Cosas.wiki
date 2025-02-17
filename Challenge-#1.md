@@ -31,21 +31,23 @@ El sistema está basado en el microcontrolador Arduino Uno R3 y emplea sensores 
 
 El sistema IoT consta de los siguientes módulos principales:
 
-Módulo de Sensores: Compuesto por sensores de temperatura (DS180b120), gas(MQ-2) y llama, encargados de monitorear las condiciones ambientales.
+* de Sensores: Compuesto por sensores de temperatura (DS180b120), gas(MQ-2) y llama, encargados de monitorear las condiciones ambientales.
 
-Módulo de Procesamiento: Arduino Uno R3, que recibe los datos de los sensores y evalúa si se cumplen las condiciones para activar una alerta.
+* Módulo de Procesamiento: Arduino Uno R3, que recibe los datos de los sensores y evalúa si se cumplen las condiciones para activar una alerta.
 
-Módulo de Alerta: Incluye un buzzer, un módulo LED RGB y una pantalla LED para alertar en caso de presencia de un incendio.
+* Módulo de Alerta: Incluye un buzzer, un módulo LED RGB y una pantalla LED para alertar en caso de presencia de un incendio.
+
+![Diagrama de arquitectura del sistema IoT]()
 
 ### Desarrollo Teórico Modular
 
 Cada módulo del sistema está diseñado para garantizar la detección y notificación de incendios de manera efectiva:
 
-Sensado: Los sensores capturan datos en tiempo real y los envían al Arduino.
+* Sensado: Los sensores capturan datos en tiempo real y los envían al Arduino.
 
-Procesamiento: Se establecen umbrales para la activación de alarmas, considerando aumentos súbitos de temperatura y la presencia de gases y llamas.
+* Procesamiento: Se establecen umbrales para la activación de alarmas, considerando aumentos súbitos de temperatura y la presencia de gases y llamas.
 
-Alerta: Cuando los valores superan los límites establecidos, los actuadores se activan para alertar al personal encargado.
+* Alerta: Cuando los valores superan los límites establecidos, los actuadores se activan para alertar al personal encargado.
 
 ### Configuración Experimental
 
