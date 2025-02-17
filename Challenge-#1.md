@@ -18,6 +18,39 @@ Los incendios forestales son un factor altamente riesgoso en Chía, Cundinamarca
 6. [Anexos](#anexos)  
 7. [Video](#video)  
 
+
+# Solución Propuesta
+
+## Restricciones de Diseño
+
+Para garantizar la efectividad y durabilidad del sistema en un entorno de bosque, se han considerado varios criterios de diseño. Inicialmente, se pensó en instalar los sensores en los árboles, sin embargo, debido a la flamabilidad de la madera, se ha optado por utilizar postes de concreto como soporte. Esto permitirá que los sensores permanezcan intactos sobre un material con propiedades aislantes y que no sufran de fluctuaciones bruscas de temperatura para no afectar las lecturas. 
+
+El sistema está basado en el microcontrolador Arduino Uno R3 y emplea sensores del kit Sunfounder: un sensor de llama, un sensor de gas (MQ-2) y un sensor de temperatura DS18B20. Para la alerta en tiempo real, se incorporan un buzzer, un módulo LED RGB y una pantalla LCD que proporcionarán señales visuales y sonoras al detectar un posible incendio.
+
+## Arquitectura Propuesta
+
+El sistema IoT consta de los siguientes módulos principales:
+
+Módulo de Sensores: Compuesto por sensores de temperatura (DS180b120), gas(MQ-2) y llama, encargados de monitorear las condiciones ambientales.
+
+Módulo de Procesamiento: Arduino Uno R3, que recibe los datos de los sensores y evalúa si se cumplen las condiciones para activar una alerta.
+
+Módulo de Alerta: Incluye un buzzer, un módulo LED RGB y una pantalla LED para alertar en caso de presencia de un incendio.
+
+### Desarrollo Teórico Modular
+
+Cada módulo del sistema está diseñado para garantizar la detección y notificación de incendios de manera efectiva:
+
+Sensado: Los sensores capturan datos en tiempo real y los envían al Arduino.
+
+Procesamiento: Se establecen umbrales para la activación de alarmas, considerando aumentos súbitos de temperatura y la presencia de gases y llamas.
+
+Alerta: Cuando los valores superan los límites establecidos, los actuadores se activan para alertar al personal encargado.
+
+### Configuración Experimental
+
+Para validar el correcto funcionamiento del sistema, se realizarán pruebas en un ambiente controlado que simule condiciones de incendio. Se grabará un video de los ensayos para documentar la eficacia del prototipo y su capacidad de detección y alerta. EN DESARROLLO...
+
 # Referencias 
 
 [1] Secretaría de Planeación, "ERB Incendios Forestales," Alcaldía de Chía, Cundinamarca, Colombia, 2022. [Online]. Available: https://pot.chia-cundinamarca.gov.co/documentos2022/ERB%20Incendios%20forestales_PUB.pdf. [Accessed: 15-Feb-2025].
