@@ -6,6 +6,8 @@ Los incendios forestales son un factor altamente riesgoso en Chía, Cundinamarca
 
 # Justificación
 
+La generación de un sistema de detección de alarma, que tenga la capacidad de capturar fenómenos relacionados al fuego (como la temperatura, el humo y la flama), puede ser crucial para salvaguardar las comunidades cercanas a coberturas vegetales y reducir el tiempo de proceder del equipo de bomberos, para extinguir el fuego. De este modo, la solución planteada en este informe es pertinente debido a que posee un sistema de adquisición de información a través de sensores, un apartado de procesamiento donde se tomarán desiciones a partir de los datos captados, y finalmente unos dispositivos actuadores, que brindarán información tanto del estado continuo de la cobertura vegetal, como alerta de peligro frente a un incendio forestal.
+
 # Estructura de la Documentación
 
 1. [Solución Propuesta](#solución-propuesta)  
@@ -31,7 +33,7 @@ El sistema está basado en el microcontrolador Arduino Uno R3 y emplea sensores 
 
 El sistema IoT consta de los siguientes módulos principales:
 
-* de Sensores: Compuesto por sensores de temperatura (DS180b120), gas(MQ-2) y llama, encargados de monitorear las condiciones ambientales.
+* Módulo de Sensores: Compuesto por sensores de temperatura (DS180b120), gas(MQ-2) y llama, encargados de monitorear las condiciones ambientales. En este sentido, 
 
 * Módulo de Procesamiento: Arduino Uno R3, que recibe los datos de los sensores y evalúa si se cumplen las condiciones para activar una alerta.
 
