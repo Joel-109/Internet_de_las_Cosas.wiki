@@ -46,7 +46,7 @@ Consiste en la etapa de recepción, procesamiento y toma de desiciones a partir 
 
 ![Diagrama de arquitectura del sistema IoT](https://github.com/Joel-109/Internet_de_las_Cosas/blob/main/Diagrama_de_Bloques.png?raw=true)
 
-### Desarrollo Teórico Modular
+## Desarrollo Teórico Modular
 
 Cada módulo del sistema está diseñado para garantizar la detección y notificación de incendios de manera efectiva:
 
