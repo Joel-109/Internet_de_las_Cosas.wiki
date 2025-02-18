@@ -44,7 +44,7 @@ Consiste en la etapa de recepción, procesamiento y toma de desiciones a partir 
 
 * Módulo de Actuadores: Incluye un buzzer, un módulo LED RGB y una pantalla LED para alertar en caso de presencia de un incendio. De esta forma, el display LCD 16x2 IC2 recibirá los datos de temperatura y gas, imprimiendolos en pantalla; el LED RGB obtendrá distintos valores que dependen de las señales de alerta, cambiando de color; y el buzzer comenzará a sonar cuando en definitiva se active la señal de alerta de incendio forestal.
 
-![Diagrama de arquitectura del sistema IoT](https://github.com/Joel-109/Internet_de_las_Cosas/blob/main/Diagrama%20aarquitectura.jpg)
+![Diagrama de arquitectura del sistema IoT](https://github.com/Joel-109/Internet_de_las_Cosas/blob/main/Diagrama_de_Bloques.png?raw=true)
 
 ### Desarrollo Teórico Modular
 
