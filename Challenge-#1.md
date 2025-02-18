@@ -74,8 +74,8 @@ En lo que concierne a la configuración Experimental, se utilizaron los siguient
 | 6 | Piezo Buzzer   | Generar un sonido llamativo, para informar la aparición de un incendio forestal. |
 | 7 | Display LCD 16x2 I2C | Informar datos relacionados a la temperatura ambiente y gases.|
 | 8 | Diodos Led (Verde y Azul) | Exponer la aparición de un aumento fuera de los límites de temperatura o gas. |
-| 9 | Resistencias | Reducir la corriente que pasa a tráves de los cables |
-| 10 | Jumpers y Cables | Conectar los distintos componentes entre sí |
+| 9 | Resistencias | Reducir la corriente que pasa a tráves de los cables. |
+| 10 | Jumpers y Cables | Conectar los distintos componentes entre sí. |
 | 11 | Protoboard | Facilita el anclaje y conexión de distintos componentes como resistores, sensores, entre otros.|
 
 **Simulación**
