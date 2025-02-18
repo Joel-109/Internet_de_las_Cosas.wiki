@@ -56,6 +56,8 @@ Cada módulo del sistema está diseñado para garantizar la detección y notific
 
 * Alerta: Cuando los valores superan los límites establecidos, los actuadores se activan para alertar al personal encargado.
 
+El siguiente Diagrama UML facilita la observación del diseño propuesto y el esquemático de hardware diseñado.
+
 ![Diagrama UML](https://github.com/Joel-109/Internet_de_las_Cosas/blob/main/Diagrama_UML.jpeg?raw=true)
 
 ### Configuración Experimental
@@ -125,6 +127,33 @@ Las conexiones físicas se llevaron a cabo de la siguiente forma:
 - Pin B -> Pin 9
 
 Con respecto al programa utilizado en el prototipo funcional, el código se encuentra en los anexos del informe. Por otro lado, 
+
+# Autoevaluación Protocolo de Pruebas
+
+El protocolo de pruebas se diseñó con el objetivo de evaluar de manera integral la respuesta y confiabilidad del sistema de detección de incendios. Para ello, se implementaron dos fases principales:
+
+## Simulación en Wokwi:
+Se realizó una simulación inicial que permitió verificar la integración de los sensores, actuadores y el procesamiento de datos. Esta etapa facilitó iteraciones rápidas en el código y en el diseño del circuito, identificando de forma temprana ajustes necesarios para la calibración de umbrales y la sincronización de las respuestas del sistema.
+
+## Pruebas en Hardware Real:
+Posteriormente, se llevaron a cabo pruebas en un entorno físico con el prototipo implementado. Estas pruebas confirmaron que el sistema respondía de manera consistente bajo diversas condiciones ambientales. Se verificó la eficacia de los mecanismos de alerta (visual y sonoro) y se evaluó el tiempo de respuesta ante la detección simultánea de condiciones anómalas en temperatura, niveles de gas y presencia de flama.
+
+## Aspectos Evaluados:
+
+### Confiabilidad:
+Las mediciones obtenidas en las simulaciones fueron coherentes con las pruebas en hardware, lo que demuestra la robustez del sistema en la detección de incendios.
+
+### Tiempo de Respuesta:
+Se constató que el sistema activaba las alertas de manera oportuna, respondiendo de forma adecuada ante la superación de los umbrales establecidos.
+
+### Escalabilidad y Modularidad:
+La arquitectura basada en abstracciones permitió ocultar la complejidad de la implementación de los sensores y actuadores, facilitando futuras ampliaciones y mejoras sin comprometer el rendimiento general.
+
+### Iteración y Refinamiento:
+El uso de una plataforma de simulación (Wokwi) en conjunto con pruebas en hardware real permitió ajustar de manera eficiente tanto el software como el diseño del circuito. Esto fue crucial para superar retos relacionados con la calibración inicial y la sincronización de respuestas.
+
+## Conclusión de la Autoevaluación:
+El protocolo de pruebas resultó ser efectivo para validar la funcionalidad y robustez del sistema. A pesar de algunos desafíos iniciales en la calibración y en la transición de un entorno simulado a hardware real, las iteraciones realizadas permitieron alcanzar un sistema confiable y escalable para la detección temprana de incendios. Esta metodología de pruebas se consolidó como una herramienta clave para identificar áreas de mejora y garantizar que el prototipo cumpla con los requisitos de seguridad y operatividad en entornos reales.
 
 # Resultados y Analísis
 
