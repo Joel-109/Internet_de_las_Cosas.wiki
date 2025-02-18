@@ -127,7 +127,22 @@ Las conexiones físicas se llevaron a cabo de la siguiente forma:
 - Pin G -> Pin 10
 - Pin B -> Pin 9
 
-Con respecto al programa utilizado en el prototipo funcional, el código se encuentra en los anexos del informe. Por otro lado, 
+### Resultados y Analísis
+
+
+Durante las pruebas, se verificó que los sensores respondieran correctamente a las condiciones esperadas. Se evaluaron los tiempos de respuesta y la activación de los actuadores de acuerdo con los umbrales establecidos. Los resultados principales fueron:
+
+- **Respuesta efectiva de los sensores:** Cada sensor reaccionó de acuerdo con su función específica.  
+  - El sensor de llama detectó la presencia de fuego.  
+  - El sensor de gas MQ-2 reaccionó al gas del encendedor.  
+  - El sensor DS18B20 mostró cambios en la temperatura captada.  
+
+- **Correcciones y mejoras:** Durante el desarrollo, se identificaron y solucionaron varios problemas, tales como:  
+  - Errores en la implementación de los colores del LED RGB.  
+  - Dificultades en la comunicación I2C con la pantalla LCD.  
+  - Ajustes en la calibración de los sensores para reducir posibles falsas alarmas.  
+
+El sistema logró un correcto funcionamiento tras la depuración del código y ajustes en la configuración de los componentes. Se comprobó que la alerta se activa en el tiempo esperado, proporcionando una herramienta eficiente para la detección temprana de incendios forestales. Adicionalmente, se observó que las condiciones ambientales pueden afectar la sensibilidad de los sensores, lo que implica que deben calibrarse adecuadamente para minimizar falsas alarmas. La latencia en la activación de los actuadores fue mínima, lo que confirma que el sistema tiene una respuesta rápida a los eventos detectados. Se concluye que el prototipo es funcional y confiable para la detección temprana de incendios forestales, con posibilidades de mejora en futuras iteraciones para aumentar su precisión y robustez.
 
 # Autoevaluación Protocolo de Pruebas
 
@@ -155,23 +170,6 @@ El uso de una plataforma de simulación (Wokwi) en conjunto con pruebas en hardw
 
 ## Conclusión de la Autoevaluación:
 El protocolo de pruebas resultó ser efectivo para validar la funcionalidad y robustez del sistema. A pesar de algunos desafíos iniciales en la calibración y en la transición de un entorno simulado a hardware real, las iteraciones realizadas permitieron alcanzar un sistema confiable y escalable para la detección temprana de incendios. Esta metodología de pruebas se consolidó como una herramienta clave para identificar áreas de mejora y garantizar que el prototipo cumpla con los requisitos de seguridad y operatividad en entornos reales.
-
-# Resultados y Analísis
-
-
-Durante las pruebas, se verificó que los sensores respondieran correctamente a las condiciones esperadas. Se evaluaron los tiempos de respuesta y la activación de los actuadores de acuerdo con los umbrales establecidos. Los resultados principales fueron:
-
-- **Respuesta efectiva de los sensores:** Cada sensor reaccionó de acuerdo con su función específica.  
-  - El sensor de llama detectó la presencia de fuego.  
-  - El sensor de gas MQ-2 reaccionó al gas del encendedor.  
-  - El sensor DS18B20 mostró cambios en la temperatura captada.  
-
-- **Correcciones y mejoras:** Durante el desarrollo, se identificaron y solucionaron varios problemas, tales como:  
-  - Errores en la implementación de los colores del LED RGB.  
-  - Dificultades en la comunicación I2C con la pantalla LCD.  
-  - Ajustes en la calibración de los sensores para reducir posibles falsas alarmas.  
-
-El sistema logró un correcto funcionamiento tras la depuración del código y ajustes en la configuración de los componentes. Se comprobó que la alerta se activa en el tiempo esperado, proporcionando una herramienta eficiente para la detección temprana de incendios forestales. Adicionalmente, se observó que las condiciones ambientales pueden afectar la sensibilidad de los sensores, lo que implica que deben calibrarse adecuadamente para minimizar falsas alarmas. La latencia en la activación de los actuadores fue mínima, lo que confirma que el sistema tiene una respuesta rápida a los eventos detectados. Se concluye que el prototipo es funcional y confiable para la detección temprana de incendios forestales, con posibilidades de mejora en futuras iteraciones para aumentar su precisión y robustez.
 
 # Conclusiones y Retos
 
