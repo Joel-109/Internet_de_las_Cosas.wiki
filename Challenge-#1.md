@@ -48,7 +48,7 @@ El sistema IoT consta de los siguientes módulos principales:
 - **Módulo de Procesamiento:**
 Consiste en la etapa de recepción, procesamiento y toma de desiciones a partir de los datos adquiridos. En este sentido, el Hardware del modulo corresponderá a un Arduino UNO, que recibirá señales tanto digitales como análogas en sus distintos puertos. Por otra parte, el software que correrá dentro del Arduino UNO será un programa que, a partir de los datos brindados por los sensores, actuará enviando información al display LCD por I2C o enviando señales digitales para activar los actuadores. Es importante aclarar que para la comunicación serial entre los dispositivos, se utilizo una velocidad de transferencia de datos de **9600 baudios**.
 
-Nota: Se utilizó una replica legal de un Arduino UNO, de modo que se intuye que el hardware utilizado posee 16 kB ISP de Memoria Flash, 512B de memoria EEPROM y 512B de Memoria SRAM.
+Nota: Un Arduino UNO suele tener 16 kB ISP de Memoria Flash, 512B de memoria EEPROM y 512B de Memoria SRAM.
 
 * Módulo de Actuadores: Incluye un buzzer, un módulo LED RGB y una pantalla LED para alertar en caso de presencia de un incendio. De esta forma, el display LCD 16x2 IC2 recibirá los datos de temperatura y gas, imprimiendolos en pantalla; el LED RGB obtendrá distintos valores que dependen de las señales de alerta, cambiando de color; Diodos Led (Azul y verde), que indicaran un aumento de temperatura (azul) o gas en el entorno, y el buzzer que comenzará a sonar cuando en definitiva se active la señal de alerta de incendio forestal.
 
