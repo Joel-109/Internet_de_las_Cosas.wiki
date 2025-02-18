@@ -193,6 +193,30 @@ A lo largo del proyecto, se enfrentaron varios desafíos que contribuyeron al ap
 
 [1] Secretaría de Planeación, "ERB Incendios Forestales," Alcaldía de Chía, Cundinamarca, Colombia, 2022. [Online]. Available: https://pot.chia-cundinamarca.gov.co/documentos2022/ERB%20Incendios%20forestales_PUB.pdf. [Accessed: 15-Feb-2025].
 
+[2] Arduino Get Started, "Arduino Flame Sensor," Arduino Get Started, n.d. [Online]. Available: https://arduinogetstarted.com/tutorials/arduino-flame-sensor. [Accessed: 15-Feb-2025].
+
+[3] Tri Jalsrimal, "Fire, Gas and Smoke Detector," Arduino Project Hub, n.d. [Online]. Available: https://projecthub.arduino.cc/trijalsrimal/fire-gas-and-smoke-detector-ced098. [Accessed: 15-Feb-2025].
+
+[4] Arduino Get Started, "Arduino RGB LED," Arduino Get Started, n.d. [Online]. Available: https://arduinogetstarted.com/tutorials/arduino-rgb-led. [Accessed: 15-Feb-2025].
+
+[5] Arduino Get Started, "Arduino LCD," Arduino Get Started, n.d. [Online]. Available: https://arduinogetstarted.com/tutorials/arduino-lcd. [Accessed: 15-Feb-2025].
+
+[6] W3Schools, "C++ Classes," W3Schools, n.d. [Online]. Available: https://www.w3schools.com/cpp/cpp_classes.asp. [Accessed: 15-Feb-2025].
+
+[7] TutorialsPoint, "C++ Interfaces," TutorialsPoint, n.d. [Online]. Available: https://www.tutorialspoint.com/cplusplus/cpp_interfaces.htm. [Accessed: 15-Feb-2025].
+
+[8] Arduino Get Started, "Arduino Temperature Sensor," Arduino Get Started, n.d. [Online]. Available: https://arduinogetstarted.com/tutorials/arduino-temperature-sensor. [Accessed: 15-Feb-2025].
+
+[9] Circuit Digest, "Interfacing Flame Sensor with Arduino," Circuit Digest, n.d. [Online]. Available: https://circuitdigest.com/microcontroller-projects/interfacing-flame-sensor-with-arduino. [Accessed: 15-Feb-2025].
+
+[10] Naylamp Mechatronics, "Tutorial: Sensor Digital de Temperatura DS18B20," Naylamp Mechatronics, n.d. [Online]. Available: https://naylampmechatronics.com/blog/46_tutorial-sensor-digital-de-temperatura-ds18b20.html. [Accessed: 15-Feb-2025].
+
+[11] YouTube, "Interfacing Flame Sensor with Arduino Tutorial," YouTube, 2019. [Online]. Available: https://www.youtube.com/watch?v=fwwI4R_97DI&t=579s. [Accessed: 15-Feb-2025].
+
+[12] YouTube, "How to Use Flame Sensor with Arduino," YouTube, 2020. [Online]. Available: https://www.youtube.com/watch?v=SHORUnKgpKE&t=505s. [Accessed: 15-Feb-2025].
+
+[13] YouTube, "Arduino Flame Sensor Tutorial," YouTube, 2021. [Online]. Available: https://www.youtube.com/watch?v=q9YC_GVHy5A. [Accessed: 15-Feb-2025].
+
 # Anexos
 
 ## Código Simulación
