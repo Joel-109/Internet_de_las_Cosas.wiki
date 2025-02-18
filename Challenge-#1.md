@@ -75,6 +75,7 @@ En lo que concierne a la configuración Experimental, se utilizaron los siguient
 Se llevó a cabo la simulación en el software WokWi _(https://wokwi.com)_, que permitió observar el comportamiento de los distintos elementos a usar, verificando que las conexiones y el programa creado, funcionarán en el entorno real. No obstante, dicho aplicativo no alcanzó a brindar cobertura a la simulación de un sensor de flama. Además, se utilizo el lenguaje propio de Arduino para programar el Arduino UNO, el código se encuentra en los anexos.
 
 --- Captura de Pantalla Simulación ---
+**Link de la Simulación:** _https://wokwi.com/projects/423089151501324289_
 
 **Prototipado**
 
