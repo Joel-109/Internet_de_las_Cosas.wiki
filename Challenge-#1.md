@@ -54,6 +54,7 @@ Cada módulo del sistema está diseñado para garantizar la detección y notific
 
 * Alerta: Cuando los valores superan los límites establecidos, los actuadores se activan para alertar al personal encargado.
 
+
 ### Configuración Experimental
 
 En lo que concierne a la configuración Experimental, se utilizaron los siguientes materiales:
