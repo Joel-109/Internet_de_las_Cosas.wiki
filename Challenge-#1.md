@@ -158,6 +158,21 @@ El protocolo de pruebas resultó ser efectivo para validar la funcionalidad y ro
 
 # Resultados y Analísis
 
+
+Durante las pruebas, se verificó que los sensores respondieran correctamente a las condiciones esperadas. Se evaluaron los tiempos de respuesta y la activación de los actuadores de acuerdo con los umbrales establecidos. Los resultados principales fueron:
+
+- **Respuesta efectiva de los sensores:** Cada sensor reaccionó de acuerdo con su función específica.  
+  - El sensor de llama detectó la presencia de fuego.  
+  - El sensor de gas MQ-2 reaccionó al gas del encendedor.  
+  - El sensor DS18B20 mostró cambios en la temperatura captada.  
+
+- **Correcciones y mejoras:** Durante el desarrollo, se identificaron y solucionaron varios problemas, tales como:  
+  - Errores en la implementación de los colores del LED RGB.  
+  - Dificultades en la comunicación I2C con la pantalla LCD.  
+  - Ajustes en la calibración de los sensores para reducir posibles falsas alarmas.  
+
+El sistema logró un correcto funcionamiento tras la depuración del código y ajustes en la configuración de los componentes. Se comprobó que la alerta se activa en el tiempo esperado, proporcionando una herramienta eficiente para la detección temprana de incendios forestales.
+
 # Conclusiones y Retos
 
 ## Conclusiones
