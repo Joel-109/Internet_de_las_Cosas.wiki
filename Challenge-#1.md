@@ -171,20 +171,27 @@ El uso de una plataforma de simulación (Wokwi) en conjunto con pruebas en hardw
 El protocolo de pruebas resultó ser efectivo para validar la funcionalidad y robustez del sistema. A pesar de algunos desafíos iniciales en la calibración y en la transición de un entorno simulado a hardware real, las iteraciones realizadas permitieron alcanzar un sistema confiable y escalable para la detección temprana de incendios. Esta metodología de pruebas se consolidó como una herramienta clave para identificar áreas de mejora y garantizar que el prototipo cumpla con los requisitos de seguridad y operatividad en entornos reales.
 
 # Conclusiones y Retos
-
 ## Conclusiones
-
 El prototipo desarrollado para la detección de incendios forestales demostró ser funcional y efectivo. Durante la fase experimental, se realizaron múltiples pruebas bajo condiciones variadas y en diferentes momentos, obteniéndose resultados consistentes y confiables. La integración de sensores (de temperatura, gas y flama), junto con los actuadores (buzzer, LED RGB y display LCD) y el procesamiento de datos a través del Arduino UNO, permitió detectar de manera temprana las condiciones que podrían derivar en un incendio. La utilización de la plataforma Wokwi facilitó una iteración rápida en el desarrollo y, posteriormente, las pruebas en hardware real permitieron refinar tanto el diseño del circuito como la arquitectura del código.
 
-## Retos
+Además, la arquitectura del código se ha diseñado de manera flexible, permitiendo que ajustes como el umbral de temperatura se puedan modificar fácilmente en un solo punto. Esto es fundamental para adaptar el sistema a distintos entornos de prueba y despliegue. Por ejemplo, en el ambiente de pruebas se registraba una temperatura base de 24 °C, por lo que se estableció un umbral de 30 °C para la activación de las alertas. Sin embargo, en el escenario real de despliegue, donde la temperatura base es de 13 °C, se ajustó el umbral a 18 °C, garantizando así una mayor precisión en la detección y minimizando falsas alarmas.
 
+## Retos
 A lo largo del proyecto, se enfrentaron varios desafíos que contribuyeron al aprendizaje y a la mejora del sistema:
 
-* Limitaciones de tiempo: La disponibilidad de tiempo fue uno de los principales retos, afectando tanto la fase de diseño como la de pruebas.
-* Pruebas del sistema: Determinar la metodología para probar el sistema de manera efectiva fue un reto. Se optó inicialmente por simulaciones en Wokwi para iterar rápidamente y, posteriormente, se realizaron pruebas en hardware real para validar y refinar el diseño.
-* Arquitectura del código: Diseñar una arquitectura de software escalable y modular fue crucial. Se tuvo que ocultar la complejidad de los detalles de implementación de los sensores y actuadores detrás de abstracciones, lo que permitió que el código fuera más fácil de mantener y ampliar.
-* Problemas con el hardware: En un inicio se intentó implementar el sistema utilizando un ESP32, pero surgieron inconvenientes para la lectura de los valores de los sensores. Este problema llevó a la decisión de utilizar un Arduino UNO, que demostró ser más confiable para esta aplicación.
+* Limitaciones de tiempo:
+La disponibilidad de tiempo fue uno de los principales retos, afectando tanto la fase de diseño como la de pruebas.
 
+* Pruebas del sistema:
+Determinar la metodología para probar el sistema de manera efectiva fue un reto. Se optó inicialmente por simulaciones en Wokwi para iterar rápidamente y, posteriormente, se realizaron pruebas en hardware real para validar y refinar el diseño.
+
+* Arquitectura del código:
+Diseñar una arquitectura de software escalable y modular fue crucial. Se tuvo que ocultar la complejidad de los detalles de implementación de los sensores y actuadores detrás de abstracciones, lo que permitió que el código fuera más fácil de mantener y ampliar.
+
+* Problemas con el hardware:
+En un inicio se intentó implementar el sistema utilizando un ESP32, pero surgieron inconvenientes para la lectura de los valores de los sensores. Este problema llevó a la decisión de utilizar un Arduino UNO, que demostró ser más confiable para esta aplicación.
+
+En resumen, a pesar de los desafíos encontrados, el proyecto logró su objetivo de crear un sistema IoT robusto, escalable y flexible para la detección temprana de incendios forestales, abriendo la puerta a futuras mejoras y aplicaciones en el monitoreo ambiental.
 
 # Referencias 
 
@@ -208,11 +215,13 @@ A lo largo del proyecto, se enfrentaron varios desafíos que contribuyeron al ap
 
 [10] Naylamp Mechatronics, "Tutorial: Sensor Digital de Temperatura DS18B20," Naylamp Mechatronics, n.d. [Online]. Available: https://naylampmechatronics.com/blog/46_tutorial-sensor-digital-de-temperatura-ds18b20.html. [Accessed: 15-Feb-2025].
 
-[11] YouTube, "Interfacing Flame Sensor with Arduino Tutorial," YouTube, 2019. [Online]. Available: https://www.youtube.com/watch?v=fwwI4R_97DI&t=579s. [Accessed: 15-Feb-2025].
+[11] Circuit Digest, "Interfacing MQ-2 Gas Sensor with Arduino," Circuit Digest, n.d. [Online]. Available: https://circuitdigest.com/microcontroller-projects/interfacing-mq2-gas-sensor-with-arduino. [Accessed: 15-Feb-2025].
 
-[12] YouTube, "How to Use Flame Sensor with Arduino," YouTube, 2020. [Online]. Available: https://www.youtube.com/watch?v=SHORUnKgpKE&t=505s. [Accessed: 15-Feb-2025].
+[12] YouTube, "Interfacing Flame Sensor with Arduino Tutorial," YouTube, 2019. [Online]. Available: https://www.youtube.com/watch?v=fwwI4R_97DI&t=579s. [Accessed: 15-Feb-2025].
 
-[13] YouTube, "Arduino Flame Sensor Tutorial," YouTube, 2021. [Online]. Available: https://www.youtube.com/watch?v=q9YC_GVHy5A. [Accessed: 15-Feb-2025].
+[13] YouTube, "How to Use Flame Sensor with Arduino," YouTube, 2020. [Online]. Available: https://www.youtube.com/watch?v=SHORUnKgpKE&t=505s. [Accessed: 15-Feb-2025].
+
+[14] YouTube, "Arduino Flame Sensor Tutorial," YouTube, 2021. [Online]. Available: https://www.youtube.com/watch?v=q9YC_GVHy5A. [Accessed: 15-Feb-2025].
 
 # Anexos
 
