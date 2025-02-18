@@ -54,7 +54,7 @@ Cada módulo del sistema está diseñado para garantizar la detección y notific
 
 ### Configuración Experimental
 
-En lo que concierne a la configuración Experimental, se llevó a cabo una simulación en el software WokWi, que permitió observar el comportamiento de los distintos elementos a usar, verificando que las conexiones y el programa creado, funcionarán en el entorno real. De este modo, se presentan los materiales usados en el desafío:
+En lo que concierne a la configuración Experimental, se utilizaron los siguientes materiales:
 
 | Número     | Material | Propósito |
 |------------|-----------|---------------|
@@ -68,10 +68,63 @@ En lo que concierne a la configuración Experimental, se llevó a cabo una simul
 | 8 | Diodos Led (Verde y Azul) | Exponer la aparición de un aumento fuera de los límites de temperatura o gas. |
 | 9 | Resistencias | Reducir la corriente que pasa a tráves de los cables |
 | 10 | Jumpers y Cables | Conectar los distintos componentes entre sí |
+| 11 | Protoboard | Facilita el anclaje y conexión de distintos componentes como resistores, sensores, entre otros.|
 
+**Simulación**
+
+Se llevó a cabo la simulación en el software WokWi, que permitió observar el comportamiento de los distintos elementos a usar, verificando que las conexiones y el programa creado, funcionarán en el entorno real. No obstante, dicho aplicativo no alcanzó a brindar cobertura a la simulación de un sensor de flama.
+
+--- Captura de Pantalla Simulación ---
+
+**Prototipado**
+
+Las conexiones físicas se llevaron a cabo de la siguiente forma:
+
+**Arduino UNO**
+- 5V -> Positivo en Protoboard
+- GND -> Negativo en Protoboard
+- Puerto USB -> COM3 Computador
+- Pin 13 -> Diodo LED Azul -> Resistencia 100 Ω -> Negativo Protoboard
+- Pin 12 -> Diodo LED Verde -> Resistencia 100 Ω -> Negativo Protoboard
+
+
+**Display LCD 16x2 I2C**
+- GND -> Negativo Protoboard 
+- VCC -> Positivo Protoboard
+- SDA -> A4 Arduino UNO
+- SCL -> A5 Arduino UNO
+
+**Sensor de Temperatura DS18B20**
+- Cable Negro -> Negativo Protoboard 
+- Cable Rojo -> Positivo Protoboard
+- Cable Amarillo:
+   - -> Pin 2 Arduino UNO
+   - -> Resistencia 4.7 Ω -> Positivo Protoboard
+
+**Sensor de Gas MQ-2**
+- GND -> Negativo Protoboard
+- VCC -> Positivo Protoboard
+- A0 -> A0 Arduino UNO
+
+**Sensor de Flama**
+- GND -> Negativo Protoboard
+- VCC -> Positivo Protoboard
+- D0 -> 6 Arduino UNO
+
+**LED RGB**
+- VCC -> Positivo Protoboard
+- GND -> Negativo Protoboard
+- Pin R -> Pin 11
+- Pin G -> Pin 10
+- Pin B -> Pin 9
+- VCC -> Positivo Protoboard
 
 Para validar el correcto funcionamiento del sistema, se realizarán pruebas en un ambiente controlado que simule condiciones de incendio. Se grabará un video de los ensayos para documentar la eficacia del prototipo y su capacidad de detección y alerta. EN DESARROLLO...
 
 # Referencias 
 
 [1] Secretaría de Planeación, "ERB Incendios Forestales," Alcaldía de Chía, Cundinamarca, Colombia, 2022. [Online]. Available: https://pot.chia-cundinamarca.gov.co/documentos2022/ERB%20Incendios%20forestales_PUB.pdf. [Accessed: 15-Feb-2025].
+
+# Anexos
+
+# Video
