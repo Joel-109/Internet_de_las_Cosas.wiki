@@ -16,6 +16,8 @@ La generación de un sistema de detección de alarma, que tenga la capacidad de 
    1.3. [Desarrollo Teórico Modular](#desarrollo-teórico-modular)  
 2. [Configuración Experimental](#configuración-experimental)  
    2.1. [Resultados y Análisis](#resultados-y-análisis)  
+   2.2 [Autoevaluación del Protocolo de Pruebas](#autoevaluación-del-protocolo-de-pruebas)
+3. [Conclusiones y Retos](#conclusiones-y-retos)
 5. [Referencias](#referencias)  
 6. [Anexos](#anexos)  
 7. [Video](#video)  
@@ -118,8 +120,11 @@ Las conexiones físicas se llevaron a cabo de la siguiente forma:
 - Pin G -> Pin 10
 - Pin B -> Pin 9
 
-Para validar el correcto funcionamiento del sistema, se realizarán pruebas en un ambiente controlado que simule condiciones de incendio. Se grabará un video de los ensayos para documentar la eficacia del prototipo y su capacidad de detección y alerta. EN DESARROLLO...
+Con respecto al programa utilizado en el prototipo funcional, el código se encuentra en los anexos del informe. Por otro lado, 
 
+# Resultados y Analísis
+
+El prototi
 # Referencias 
 
 [1] Secretaría de Planeación, "ERB Incendios Forestales," Alcaldía de Chía, Cundinamarca, Colombia, 2022. [Online]. Available: https://pot.chia-cundinamarca.gov.co/documentos2022/ERB%20Incendios%20forestales_PUB.pdf. [Accessed: 15-Feb-2025].
