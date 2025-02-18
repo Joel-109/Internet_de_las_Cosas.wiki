@@ -16,10 +16,11 @@ La generación de un sistema de detección de alarma, que tenga la capacidad de 
    1.1. [Restricciones de Diseño](#restricciones-de-diseño)  
    1.2. [Arquitectura Propuesta](#arquitectura-propuesta)  
    1.3. [Desarrollo Teórico Modular](#desarrollo-teórico-modular)  
-2. [Configuración Experimental](#configuración-experimental)  
+2. [Configuración Experimental](#configuración-experimental)    
    2.1. [Resultados y Análisis](#resultados-y-análisis)  
    2.2 [Autoevaluación del Protocolo de Pruebas](#autoevaluación-del-protocolo-de-pruebas)
-3. [Conclusiones y Retos](#conclusiones-y-retos)
+3. [Conclusiones y Retos](#conclusiones-y-retos)  
+
    3.1 [Conclusiones](#conclusiones)
    3.2 [Retos](#retos)
 4. [Referencias](#referencias)  
