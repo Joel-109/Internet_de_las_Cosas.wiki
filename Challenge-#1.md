@@ -697,4 +697,6 @@ void loop() {
 
 En cuanto a la evidencia del funcionamiento de la solución propuesta, el siguiente vínculo redirige al video de la experimentación del desafío.
 
+https://github.com/Joel-109/Internet_de_las_Cosas/blob/main/DesafioIoT.mp4
+
 **Link Evidencia:** https://www.youtube.com/watch?v=HEBBs4YuRQA
