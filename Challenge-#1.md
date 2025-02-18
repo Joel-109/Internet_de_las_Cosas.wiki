@@ -592,6 +592,21 @@ void loop() {
     controller->update();
 }
 ```
+# Conclusiones y Retos
+
+## Conclusiones
+
+El prototipo desarrollado para la detección de incendios forestales demostró ser funcional y efectivo. Durante la fase experimental, se realizaron múltiples pruebas bajo condiciones variadas y en diferentes momentos, obteniéndose resultados consistentes y confiables. La integración de sensores (de temperatura, gas y flama), junto con los actuadores (buzzer, LED RGB y display LCD) y el procesamiento de datos a través del Arduino UNO, permitió detectar de manera temprana las condiciones que podrían derivar en un incendio. La utilización de la plataforma Wokwi facilitó una iteración rápida en el desarrollo y, posteriormente, las pruebas en hardware real permitieron refinar tanto el diseño del circuito como la arquitectura del código.
+
+## Retos
+
+A lo largo del proyecto, se enfrentaron varios desafíos que contribuyeron al aprendizaje y a la mejora del sistema:
+
+* Limitaciones de tiempo: La disponibilidad de tiempo fue uno de los principales retos, afectando tanto la fase de diseño como la de pruebas.
+* Pruebas del sistema: Determinar la metodología para probar el sistema de manera efectiva fue un reto. Se optó inicialmente por simulaciones en Wokwi para iterar rápidamente y, posteriormente, se realizaron pruebas en hardware real para validar y refinar el diseño.
+* Arquitectura del código: Diseñar una arquitectura de software escalable y modular fue crucial. Se tuvo que ocultar la complejidad de los detalles de implementación de los sensores y actuadores detrás de abstracciones, lo que permitió que el código fuera más fácil de mantener y ampliar.
+* Problemas con el hardware: En un inicio se intentó implementar el sistema utilizando un ESP32, pero surgieron inconvenientes para la lectura de los valores de los sensores. Este problema llevó a la decisión de utilizar un Arduino UNO, que demostró ser más confiable para esta aplicación.
+
 # Video
 
 En cuanto a la evidencia del funcionamiento de la solución propuesta, el siguiente vínculo redirige al video de la experimentación del desafío.
