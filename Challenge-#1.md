@@ -674,7 +674,7 @@ void setup() {
 
     rgbLed = new RgbLed(11, 10, 9);
 
-    controller = new Controller(tempSensor, gasSensor, flameSensor, lcd, led_temp, led_gas, piezo, rgbLed, 30.0, 500.0);
+    controller = new Controller(tempSensor, gasSensor, flameSensor, lcd, led_temp, led_gas, piezo, rgbLed, 18.0, 500.0);
 
     Serial.println("Controller initialized.");
 }
