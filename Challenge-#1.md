@@ -20,6 +20,8 @@ La generación de un sistema de detección de alarma, que tenga la capacidad de 
    2.1. [Resultados y Análisis](#resultados-y-análisis)  
    2.2 [Autoevaluación del Protocolo de Pruebas](#autoevaluación-del-protocolo-de-pruebas)
 3. [Conclusiones y Retos](#conclusiones-y-retos)
+   3.1 [Conclusiones](#conclusiones)
+   3.2 [Retos](#retos)
 5. [Referencias](#referencias)  
 6. [Anexos](#anexos)  
 7. [Video](#video)  
