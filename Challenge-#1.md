@@ -129,7 +129,6 @@ Las conexiones físicas se llevaron a cabo de la siguiente forma:
 
 ### Resultados y Analísis
 
-
 Durante las pruebas, se verificó que los sensores respondieran correctamente a las condiciones esperadas. Se evaluaron los tiempos de respuesta y la activación de los actuadores de acuerdo con los umbrales establecidos. Los resultados principales fueron:
 
 - **Respuesta efectiva de los sensores:** Cada sensor reaccionó de acuerdo con su función específica.  
@@ -142,7 +141,7 @@ Durante las pruebas, se verificó que los sensores respondieran correctamente a 
   - Dificultades en la comunicación I2C con la pantalla LCD.  
   - Ajustes en la calibración de los sensores para reducir posibles falsas alarmas.  
 
-El sistema logró un correcto funcionamiento tras la depuración del código y ajustes en la configuración de los componentes. Se comprobó que la alerta se activa en el tiempo esperado, proporcionando una herramienta eficiente para la detección temprana de incendios forestales. Adicionalmente, se observó que las condiciones ambientales pueden afectar la sensibilidad de los sensores, lo que implica que deben calibrarse adecuadamente para minimizar falsas alarmas. La latencia en la activación de los actuadores fue mínima, lo que confirma que el sistema tiene una respuesta rápida a los eventos detectados. Se concluye que el prototipo es funcional y confiable para la detección temprana de incendios forestales, con posibilidades de mejora en futuras iteraciones para aumentar su precisión y robustez.
+El sistema logró un correcto funcionamiento tras la depuración del código y ajustes en la configuración de los componentes. Se comprobó que la alerta se activa en el tiempo esperado, proporcionando una herramienta eficiente para la detección temprana de incendios forestales. Adicionalmente, se observó que las condiciones ambientales pueden afectar la sensibilidad de los sensores, lo que implica que deben seleccionarse adecuadamente las ubicaciones falsas negativos. La latencia en la activación de los actuadores fue mínima, lo que confirma que el sistema tiene una respuesta rápida a los eventos detectados. Se concluye que el prototipo es funcional y confiable para la detección temprana de incendios forestales, con posibilidades de mejora en futuras iteraciones para aumentar su precisión y robustez.
 
 # Autoevaluación Protocolo de Pruebas
 
