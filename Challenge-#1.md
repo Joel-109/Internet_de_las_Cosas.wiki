@@ -61,7 +61,7 @@ El siguiente Diagrama UML facilita la observación del diseño propuesto y el es
 
 ![Diagrama UML](https://github.com/Joel-109/Internet_de_las_Cosas/blob/main/Diagrama_UML.jpeg?raw=true)
 
-## Configuración Experimental
+# Configuración Experimental
 
 En lo que concierne a la configuración Experimental, se utilizaron los siguientes materiales:
 
