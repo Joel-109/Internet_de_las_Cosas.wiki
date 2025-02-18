@@ -59,7 +59,7 @@ Cada módulo del sistema está diseñado para garantizar la detección y notific
 
 El siguiente Diagrama UML facilita la observación del diseño propuesto y el esquemático de hardware diseñado.
 
-![Diagrama UML](https://github.com/Joel-109/Internet_de_las_Cosas/blob/main/Diagrama_UML.jpeg?raw=true)
+![Diagrama UML](https://github.com/Joel-109/Internet_de_las_Cosas/blob/main/flow_diagram.png?raw=true)
 
 # Configuración Experimental
 
