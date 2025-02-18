@@ -590,3 +590,7 @@ void loop() {
 }
 ```
 # Video
+
+En cuanto a la evidencia del funcionamiento de la solución propuesta, el siguiente vínculo redirige al video de la experimentación del desafío.
+
+**Link Evidencia:** https://www.youtube.com/watch?v=HEBBs4YuRQA
