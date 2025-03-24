@@ -34,6 +34,11 @@ La generación de un sistema de detección de alarma, que tenga la capacidad de 
 # 1. Solución Propuesta
 
 ## 1.1 Restricciones de Diseño 
+### Establecimiento de Umbrales para la Detección de Gases
+
+El sensor MQ-2 es ampliamente utilizado en sistemas de detección de incendios y monitoreo ambiental debido a su sensibilidad a gases inflamables y humo. En diversos proyectos de detección de incendios forestales basados en IoT, se han utilizado umbrales de referencia cercanos a **400 unidades en la lectura analógica**, como punto de partida para la detección de gases. 
+
+Sin embargo, es fundamental destacar que este valor debe **ajustarse durante la fase de testeo en el ambiente específico** donde se instalará el sensor, ya que **factores ambientales como la temperatura, la humedad y la concentración base de gases** afectan su comportamiento. Por esta razón, se recomienda realizar una **calibración en campo** para determinar un umbral preciso y confiable, reduciendo así los falsos positivos y asegurando una respuesta adecuada del sistema (Silva et al., 2019).
 
 ## 1.2. Arquitectura Propuesta
 
@@ -46,5 +51,8 @@ En lo que concierne a la arquitectura planteada, a continuación se exponen los 
 - Módulo de Monitoreo: Este apartado corresponderá a los distintos dispositivos conectados a la WLAN de la alcaldia, que tendrán la posibilidad de observar los factores de los bosques forestales y el riesgo frente a incendios en tiempo real mediante una página web. De igual manera, dichos aparatos tendrán la potestad de controlar remotamente factores como el umbral de gas, cambio de temperatura repentino y la desactivación de alarmas.
 
 
+#### Referencias
 
+Silva, I. M., Silva, A. A., Pereira, R. M., & da Silva, I. J. (2019). *Acquisition and calibration interface for gas sensors*.  
+Disponible en: [https://www.researchgate.net/publication/330597436_Acquisition_and_Calibration_Interface_for_Gas_Sensors](https://www.researchgate.net/publication/330597436_Acquisition_and_Calibration_Interface_for_Gas_Sensors)
 
